@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CEZAR AGENT | Premium Lots For Sale</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html{
+    scroll-behavior:smooth;
+}
+
+.hero-bg{
+    background-image:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef');
+    background-size:cover;
+    background-position:center;
+}
+
+.carousel-track{
+    display:flex;
+    transition:transform .6s ease;
+}
+
+.carousel-track img{
+    width:100%;
+    flex-shrink:0;
+}
+</style>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full bg-white shadow-lg z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div>
+            <img
+    src="cesar.jpg"
+    alt="CEZAR AGENT Logo"
+    class="h-14 w-auto">
+        </div>
+
+        <div class="hidden md:flex gap-6">
+            <a href="#gallery" class="hover:text-red-600">Gallery</a>
+            <a href="#property" class="hover:text-red-600">Property</a>
+            <a href="#inquiry" class="hover:text-red-600">Inquiry</a>
+        </div>
+
+        <a href="#contact"
+           class="bg-red-600 text-white px-5 py-2 rounded-lg hover:bg-red-700 transition">
+           Inquire Now
+        </a>
+
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-bg min-h-screen flex items-center justify-center text-center px-6">
+
+    <div class="max-w-4xl">
+
+        <h1 class="text-6xl md:text-7xl font-extrabold text-white mb-5">
+            CEZAR TV
+        </h1>
+
+        <h2 class="text-3xl text-red-300 mb-6">
+            LOTS FOR SALE
+        </h2>
+
+        <p class="text-white text-lg mb-10">
+            Invest in your future with premium residential,
+            commercial and investment-ready properties.
+        </p>
+
+        <a href="#property"
+           class="bg-red-600 hover:bg-red-400 text-white px-8 py-4 rounded-xl text-lg font-semibold transition">
+           View Property
+        </a>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-20 bg-white">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-10">
+            <h2 class="text-4xl font-bold text-gray-800">
+                Property Gallery
+            </h2>
+
+            <p class="text-gray-500 mt-3">
+                Explore the property from different views.
+            </p>
+        </div>
+
+        <div class="relative overflow-hidden rounded-3xl shadow-2xl">
+            
+
+            <div id="carouselTrack" class="carousel-track">
+
+                <img src="https://scontent.fmnl4-3.fna.fbcdn.net/v/t39.30808-6/714748933_122139887157120507_9215325839873766731_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF-S5NXRR_FqS0TOUtsurCeG50fie8O4IcbnR-J7w7gh8W-FV18SxR2vM7RLq1uDCBLQRzBhwhpb6ql-xr6D_Du&_nc_ohc=FXYU4vVdkGcQ7kNvwF95SeW&_nc_oc=AdozxS6S5n-Fj_Xl-WYqT9jqbBQMGiyXhNjGZ2UIoeM7sSzZv5nH73NKgUd9tPtKRn8&_nc_zt=23&_nc_ht=scontent.fmnl4-3.fna&_nc_gid=hoLQA2MqAcXizHhIn5DAyw&_nc_ss=7b2a8&oh=00_Af8IG5qiYg84PcqysM8Uvj1J4UferwhLWqE7NxDOi6gjFw&oe=6A2719A8"
+
+                    alt="Lot">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+                    alt="Lot">
+
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+                    alt="Lot">
+
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+                    alt="Lot">
+
+            </div>
+
+            <button
+                onclick="prevSlide()"
+                class="absolute left-4 top-1/2 -translate-y-1/2 bg-white p-4 rounded-full shadow-lg">
+                ❮
+            </button>
+
+            <button
+                onclick="nextSlide()"
+                class="absolute right-4 top-1/2 -translate-y-1/2 bg-white p-4 rounded-full shadow-lg">
+                ❯
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROPERTY DETAILS -->
+<section id="property" class="py-20">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-14">
+            <h2 class="text-4xl font-bold">
+                Property Details
+            </h2>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-6 mb-12">
+
+            <div class="bg-white p-6 rounded-2xl shadow text-center">
+                <h3 class="text-3xl font-bold text-green-700">500</h3>
+                <p>Square Meters</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow text-center">
+                <h3 class="text-3xl font-bold text-green-700">₱5M</h3>
+                <p>Property Value</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow text-center">
+                <h3 class="text-3xl font-bold text-green-700">Ready</h3>
+                <p>For Development</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow text-center">
+                <h3 class="text-3xl font-bold text-green-700">24/7</h3>
+                <p>Security</p>
+            </div>
+
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl p-10">
+
+            <h3 class="text-3xl font-bold text-green-700 mb-6">
+                Prime Residential Lot
+            </h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <div>
+                    <p class="mb-4">
+                        <strong>Location:</strong>
+                        Quezon City, Philippines
+                    </p>
+
+                    <p class="mb-4">
+                        <strong>Lot Area:</strong>
+                        500 sqm
+                    </p>
+
+                    <p class="mb-4">
+                        <strong>Price:</strong>
+                        ₱5,000,000
+                    </p>
+
+                    <p class="mb-4">
+                        <strong>Status:</strong>
+                        Available
+                    </p>
+                </div>
+
+                <div>
+                    <p class="text-gray-600 leading-relaxed">
+                        This premium lot is located in a strategic
+                        area with excellent accessibility to schools,
+                        malls, hospitals and transportation hubs.
+                        Perfect for residential, commercial or
+                        long-term investment purposes.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="bg-white py-20">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold">
+                Why Invest Here?
+            </h2>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-8">
+
+            <div class="p-6 rounded-2xl shadow-lg">
+                <h3 class="font-bold text-xl mb-3">
+                    Prime Location
+                </h3>
+                <p>
+                    Near schools, malls and business centers.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl shadow-lg">
+                <h3 class="font-bold text-xl mb-3">
+                    Accessible Roads
+                </h3>
+                <p>
+                    Easy access to highways and transport.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl shadow-lg">
+                <h3 class="font-bold text-xl mb-3">
+                    High ROI
+                </h3>
+                <p>
+                    Strong property appreciation potential.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl shadow-lg">
+                <h3 class="font-bold text-xl mb-3">
+                    Safe Community
+                </h3>
+                <p>
+                    Secure and peaceful environment.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INQUIRY -->
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact bg-gray-900 text-white py-20">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-10">
+            <h2 class="text-4xl font-bold">
+                Contact CEZAR TIONGCO
+            </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="bg-gray-800 p-6 rounded-2xl text-center">
+                <h3 class="text-xl font-bold mb-3">
+                    📞 Phone
+                </h3>
+                <p>+63 912 345 6789</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-2xl text-center">
+                <h3 class="text-xl font-bold mb-3">
+                    ✉ Email
+                </h3>
+                <p>cezaragent@gmail.com</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-2xl text-center">
+                <h3 class="text-xl font-bold mb-3">
+                    📍 Location
+                </h3>
+                <p>Quezon City, Philippines</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-center text-gray-400 py-6">
+    © 2026 CEZAR AGENT. All Rights Reserved.
+</footer>
+
+<script>
+let currentSlide = 0;
+
+const track = document.getElementById("carouselTrack");
+const slides = track.children;
+
+function showSlide(index){
+    track.style.transform =
+    `translateX(-${index * 100}%)`;
+}
+
+function nextSlide(){
+    currentSlide =
+    (currentSlide + 1) % slides.length;
+
+    showSlide(currentSlide);
+}
+
+function prevSlide(){
+    currentSlide =
+    (currentSlide - 1 + slides.length)
+    % slides.length;
+
+    showSlide(currentSlide);
+}
+
+setInterval(nextSlide, 4000);
+
+document.getElementById("inquiryForm")
+.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    alert("Thank you! Your inquiry has been submitted to CEZAR AGENT.");
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
